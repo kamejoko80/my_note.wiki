@@ -14,3 +14,5 @@ http://www.penninkhof.com/2015/03/esp8266-open-sdk/
 http://www.kosagi.com/w/index.php?title=NeTV_AMI_Instance
 
 https://harizanov.com/2014/11/esp8266-powered-web-server-led-control-dht22-temperaturehumidity-sensor-reading/
+
+http://www.oreilly.com/openbook/cgi/ch04_01.html
