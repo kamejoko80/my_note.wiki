@@ -18,3 +18,5 @@ https://harizanov.com/2014/11/esp8266-powered-web-server-led-control-dht22-tempe
 http://www.oreilly.com/openbook/cgi/ch04_01.html
 
 https://www.own-mailbox.com/libre.html --- Open Hardware
+
+http://www.lowrisc.org/docs/tutorial/
