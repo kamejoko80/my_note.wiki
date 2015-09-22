@@ -20,3 +20,5 @@ http://www.oreilly.com/openbook/cgi/ch04_01.html
 https://www.own-mailbox.com/libre.html --- Open Hardware
 
 http://www.lowrisc.org/docs/tutorial/
+
+http://www.nxp.com/documents/data_sheet/PCF8563.pdf
