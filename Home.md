@@ -26,3 +26,5 @@ http://www.nxp.com/documents/data_sheet/PCF8563.pdf
 http://dangerousprototypes.com/2015/08/23/app-note-get-a-constant-5v-output-by-switching-between-a-5v-input-and-a-single-cell-li-rechargeable-cell/
 
 http://onlinehtmltools.com/tab-generator/?skin=skin2&position=left&effect=basic_display#skin1-left-basic_display
+
+http://callmenick.com/post/simple-tabbed-content-area-with-css-and-jquery ---CSS Tab tutorial
