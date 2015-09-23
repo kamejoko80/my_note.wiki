@@ -22,3 +22,5 @@ https://www.own-mailbox.com/libre.html --- Open Hardware
 http://www.lowrisc.org/docs/tutorial/
 
 http://www.nxp.com/documents/data_sheet/PCF8563.pdf
+
+http://dangerousprototypes.com/2015/08/23/app-note-get-a-constant-5v-output-by-switching-between-a-5v-input-and-a-single-cell-li-rechargeable-cell/
