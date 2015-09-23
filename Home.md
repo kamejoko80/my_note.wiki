@@ -28,3 +28,5 @@ http://dangerousprototypes.com/2015/08/23/app-note-get-a-constant-5v-output-by-s
 http://onlinehtmltools.com/tab-generator/?skin=skin2&position=left&effect=basic_display#skin1-left-basic_display
 
 http://callmenick.com/post/simple-tabbed-content-area-with-css-and-jquery ---CSS Tab tutorial
+
+http://inspirationalpixels.com/tutorials/creating-tabs-with-html-css-and-jquery
