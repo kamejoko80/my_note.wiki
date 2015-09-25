@@ -30,3 +30,7 @@ http://onlinehtmltools.com/tab-generator/?skin=skin2&position=left&effect=basic_
 http://callmenick.com/post/simple-tabbed-content-area-with-css-and-jquery ---CSS Tab tutorial
 
 http://inspirationalpixels.com/tutorials/creating-tabs-with-html-css-and-jquery
+
+http://m.tienganh123.com/de-thi-thu-full --- Luyen TOEIC
+
+http://learn.shayhowe.com/html-css/building-your-first-web-page/ --- HTML tutorial
