@@ -44,3 +44,5 @@ http://dientutaiphu.blogspot.com/2015/02/thiet-ke-hoan-chinh-mach-nguon-xung.htm
 http://www.thailin.com.hk/?page_id=773 -- Bien Ap co thong so
 
 http://designscrazed.org/html5-css3-accordion-tabs/
+
+http://www.entheosweb.com/tutorials/css/tabs.asp
