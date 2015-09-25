@@ -34,3 +34,5 @@ http://inspirationalpixels.com/tutorials/creating-tabs-with-html-css-and-jquery
 http://m.tienganh123.com/de-thi-thu-full --- Luyen TOEIC
 
 http://learn.shayhowe.com/html-css/building-your-first-web-page/ --- HTML tutorial
+
+http://tw.taobao.com/item/520466999453.htm?spm=a1z3o.7406521.101.230.HAOuKS&abtest=_AB-LR492-LR501-PR492-PR501 -- 240V to 5VDC
