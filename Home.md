@@ -48,3 +48,5 @@ http://designscrazed.org/html5-css3-accordion-tabs/
 http://www.entheosweb.com/tutorials/css/tabs.asp
 
 https://developer.qualcomm.com/hardware/qca4002-4/tools
+
+https://chocolatey.org/
