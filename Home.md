@@ -54,3 +54,7 @@ https://chocolatey.org/
 http://www.drivermax.com/driver/search/search_version.php?devicename=Marvell(R)+WTP%3A+Tools+package+USB+Driver+for+PXA168+(Armada+16x)&win_ver=6.1&win_arch=64
 
 gcc-arm-none-eabi-4_9-2015q3
+
+		/* Enable Console on UART2 */
+		MFP88_UART2_RXD,
+		MFP89_UART2_TXD,
