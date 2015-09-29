@@ -55,6 +55,8 @@ http://www.drivermax.com/driver/search/search_version.php?devicename=Marvell(R)+
 
 gcc-arm-none-eabi-4_9-2015q3
 
-		/* Enable Console on UART2 */
-		MFP88_UART2_RXD,
-		MFP89_UART2_TXD,
+/* Enable Console on UART2 */
+MFP88_UART2_RXD,
+MFP89_UART2_TXD,
+
+http://mind42.com/ --- Minmap rat hay
