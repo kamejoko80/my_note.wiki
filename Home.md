@@ -50,3 +50,5 @@ http://www.entheosweb.com/tutorials/css/tabs.asp
 https://developer.qualcomm.com/hardware/qca4002-4/tools
 
 https://chocolatey.org/
+
+http://www.drivermax.com/driver/search/search_version.php?devicename=Marvell(R)+WTP%3A+Tools+package+USB+Driver+for+PXA168+(Armada+16x)&win_ver=6.1&win_arch=64
