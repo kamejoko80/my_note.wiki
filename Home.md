@@ -62,3 +62,5 @@ MFP89_UART2_TXD,
 http://mind42.com/ --- Minmap rat hay
 
 http://www.denx-cs.de/doku/?q=m53evkopenocd ---> Debug kernel with openocd
+
+http://jsevy.com/linux/ARM_Linux_boot_sequence.html ---> ARM booting
