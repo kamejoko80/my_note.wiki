@@ -1,3 +1,5 @@
 [802.11 SoftMac Document](https://uwspace.uwaterloo.ca/bitstream/handle/10012/3744/SoftMAC%20in%20Heterogeneous%20Wireless%20Networks%20(2008).pdf?sequence=1)
 
 [IEEE 802.11 Presentation ](https://cseweb.ucsd.edu/classes/wi13/cse222A-a/lectures/222A-wi13-l17.pdf)
+
+[Lesson from https://cseweb.ucsd.edu](https://cseweb.ucsd.edu/classes/wi13/cse222A-a/lectures/)
