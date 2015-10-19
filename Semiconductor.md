@@ -2,3 +2,4 @@
 
 XC3S400A --> FPGA gia re
 XC3S400A-4FTG256C
+HY27UF084G2B ---> For Tegra 2 board
