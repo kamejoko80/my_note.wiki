@@ -5,3 +5,5 @@ XC3S400A --> FPGA gia re
 XC3S400A-4FTG256C
 
 HY27UF084G2B ---> For Tegra 2 board
+
+[MCIMX6Q5EYM12AC](http://tw.taobao.com/item/42634082712.htm?spm=a1z3o.7406521.101.319.nGxqzJ&abtest=_AB-LR517-PV517_2117)
