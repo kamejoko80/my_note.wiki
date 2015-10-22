@@ -5,3 +5,5 @@
 [Lesson from https://cseweb.ucsd.edu](https://cseweb.ucsd.edu/classes/wi13/cse222A-a/lectures/)
 
 [Tegra 2 U-boot Patch](http://antmicro.se/Blog/tag/nvidia-tegra-2/)
+
+[http://antmicro.se](http://antmicro.se/Blog/2012/06/)
