@@ -3,3 +3,5 @@
 [IEEE 802.11 Presentation ](https://cseweb.ucsd.edu/classes/wi13/cse222A-a/lectures/222A-wi13-l17.pdf)
 
 [Lesson from https://cseweb.ucsd.edu](https://cseweb.ucsd.edu/classes/wi13/cse222A-a/lectures/)
+
+[Tegra 2 U-boot Patch](http://antmicro.se/Blog/tag/nvidia-tegra-2/)
