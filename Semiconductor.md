@@ -9,3 +9,5 @@ HY27UF084G2B ---> For Tegra 2 board
 [MCIMX6Q5EYM12AC](http://tw.taobao.com/item/42634082712.htm?spm=a1z3o.7406521.101.319.nGxqzJ&abtest=_AB-LR517-PV517_2117)
 
 [NVIDIA TEGRA CHIP PART NUMBER](http://www.wikiwand.com/en/Tegra)
+
+K4B4G1646E-BCK0 : DDR3 for S5P4418
