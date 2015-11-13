@@ -7,3 +7,5 @@
 [Tegra 2 U-boot Patch](http://antmicro.se/Blog/tag/nvidia-tegra-2/)
 
 [http://antmicro.se](http://antmicro.se/Blog/2012/06/)  ---> Blog hay ve embedded
+
+http://bbs.ntpcb.com/
