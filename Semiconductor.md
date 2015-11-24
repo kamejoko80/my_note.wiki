@@ -11,3 +11,5 @@ HY27UF084G2B ---> For Tegra 2 board
 [NVIDIA TEGRA CHIP PART NUMBER](http://www.wikiwand.com/en/Tegra)
 
 K4B4G1646E-BCK0 : DDR3 for S5P4418
+
+[HC0630-2R2M 2.2uH Power Inductor](http://tw.taobao.com/item/4758367403.htm?spm=a1z3o.7406521.101.113.ouZxEk&abtest=_AB-LR492-LR501-LR517-LR895-PR492-PR501-PR517-PV895_2351)
