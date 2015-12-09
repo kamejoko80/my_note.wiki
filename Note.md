@@ -9,3 +9,5 @@
 [http://antmicro.se](http://antmicro.se/Blog/2012/06/)  ---> Blog hay ve embedded
 
 http://bbs.ntpcb.com/
+
+[Choose right inductor for DC/DC step down regulator](http://www.ti.com/lit/an/slva157/slva157.pdf)
