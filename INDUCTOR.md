@@ -1,4 +1,4 @@
-[Cuon day 2R2 dep](SWPA4018S2R2MT)
+Part number cuon day dep 2.2uH : SWPA4018S2R2MT
 
 [Bourns](http://www.bourns.com/data/global/pdfs/SRR4011.pdf)
 
