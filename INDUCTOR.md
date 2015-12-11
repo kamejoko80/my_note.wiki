@@ -1,4 +1,4 @@
-Part number cuon day dep 2.2uH : SWPA4018S2R2MT
+[Part number cuon day dep 2.2uH : SWPA4018S2R2MT](http://www.sunlordinc.com/UploadFiles/PDF_Cat/20120507195622361.pdf) 
 
 [Bourns](http://www.bourns.com/data/global/pdfs/SRR4011.pdf)
 
