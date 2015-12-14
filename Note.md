@@ -16,9 +16,6 @@ http://bbs.ntpcb.com/
 [Choose right inductor for DC/DC step down regulator](http://www.ti.com/lit/an/slva157/slva157.pdf)
 
 
-UT4418 Boot from SD card :: 
+UT4418 Boot from SD card : 
 
-
-如图: 要支持SD卡升级将h 3用0欧电阻短
-接 ′ 6, 了囝o欧电阻短接 ′ 5 , 7用0欧电阻短
-接， 之后耽能支持即卡升级 
+如图: 要支持SD卡升级将1,3用0欧电阻短接6,7用0欧电阻短接,5,7用0欧电阻短接,之后耽能支持即卡升级 
