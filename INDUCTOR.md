@@ -3,3 +3,5 @@
 [Bourns](http://www.bourns.com/data/global/pdfs/SRR4011.pdf)
 
 [Accetek](http://www.accetek.com/sites/default/files/drawings/1MT_Dimensions.pdf)
+
+[TDK INDUCTOR CATALOG](https://product.tdk.com/info/en/products/inductor/inductor/smd/catalog.html)
