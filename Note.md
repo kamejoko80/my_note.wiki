@@ -29,3 +29,5 @@ UT4418 Boot from SD card :
 5,7用0欧电阻短接
 
 之后耽能支持即卡升级 
+
+[Best Windows Command Promt](http://www.makeuseof.com/tag/windows-command-prompt-simpler/)
