@@ -3,3 +3,5 @@
 [How iBeacon Work](http://www.warski.org/blog/2014/01/how-ibeacons-work/)
 
 [CC2541 iBeacon](http://www.ti.com/tool/CC2541-SENSORTAG-IBEACON-RD)
+
+[TI SensorTag](http://processors.wiki.ti.com/index.php/SensorTag_User_Guide)
