@@ -5,3 +5,5 @@
 [CC2541 iBeacon](http://www.ti.com/tool/CC2541-SENSORTAG-IBEACON-RD)
 
 [TI SensorTag](http://processors.wiki.ti.com/index.php/SensorTag_User_Guide)
+
+[Bluetooth protocol Range Finder](http://publications.lib.chalmers.se/records/fulltext/199826/199826.pdf)
