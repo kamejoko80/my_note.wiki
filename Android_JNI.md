@@ -1,3 +1,5 @@
+[Compile Native Code With Android Studio](http://kvurd.com/blog/compiling-a-cpp-library-for-android-with-android-studio/)
+
 [JNI WITH ANDROID STUDIO](https://codelabs.developers.google.com/codelabs/android-studio-jni/index.html?index=..%2F..%2Findex#0)
 
 [http://openframeworks.cc/setup/android-studio/](http://openframeworks.cc/setup/android-studio/)
