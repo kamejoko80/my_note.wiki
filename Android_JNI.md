@@ -11,3 +11,5 @@
 [http://electrofriends.com/articles/jni/jni-part1-java-native-interface/](http://electrofriends.com/articles/jni/jni-part1-java-native-interface/)
 
 [http://grepcode.com/file/repo1.maven.org/maven2/org.robolectric/android-all/4.4_r1-robolectric-0/android/hardware/SerialPort.java](http://grepcode.com/file/repo1.maven.org/maven2/org.robolectric/android-all/4.4_r1-robolectric-0/android/hardware/SerialPort.java)
+
+[Android Hacker Book](http://upload.evilzone.org/download.php?id=7357778&type=rar)
