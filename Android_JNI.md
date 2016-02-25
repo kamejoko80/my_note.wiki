@@ -1,3 +1,5 @@
+[Discuss Native Code on NanoPi2](http://www.friendlyarm.net/forum/topic/6529)
+
 [Compile Native Code With Android Studio](http://kvurd.com/blog/compiling-a-cpp-library-for-android-with-android-studio/)
 
 [JNI WITH ANDROID STUDIO](https://codelabs.developers.google.com/codelabs/android-studio-jni/index.html?index=..%2F..%2Findex#0)
