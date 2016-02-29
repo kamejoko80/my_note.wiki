@@ -1,3 +1,6 @@
+
+[https://en.wikipedia.org/wiki/Comparison_of_real-time_operating_systems](https://en.wikipedia.org/wiki/Comparison_of_real-time_operating_systems)
+
 Welcome to the my_note wiki!
 
 http://www.kosagi.com/forums/viewtopic.php?id=206
