@@ -2,6 +2,8 @@
 
 [http://www.ti.com/product/CC1200/technicaldocuments](http://www.ti.com/product/CC1200/technicaldocuments)
 
+[https://github.com/RIOT-OS/RIOT/wiki/How-to-install-6LoWPAN-Linux-Kernel-on-Raspberry-Pi](https://github.com/RIOT-OS/RIOT/wiki/How-to-install-6LoWPAN-Linux-Kernel-on-Raspberry-Pi)
+
 [http://electronicdesign.com/what-s-difference-between/what-s-difference-between-ieee-802154-and-zigbee-wireless](http://electronicdesign.com/what-s-difference-between/what-s-difference-between-ieee-802154-and-zigbee-wireless)
 
 [https://wiki.analog.com/resources/tools-software/linux-drivers/networking-mac802154/adf7242]
