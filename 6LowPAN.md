@@ -6,7 +6,9 @@ For Debian S5P4418 :
 
    - $ apt-get install libnl-3-dev
    
-   - $ apt-get install apt-get install byacc    
+   - $ apt-get install bison
+   
+   - $ apt-get intall flex    
 
 2> See this turtorial : http://linux-zigbee.sourceforge.net/cgi-bin/trac.cgi/wiki/GettingStarted-0.2
 
