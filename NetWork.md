@@ -1,3 +1,6 @@
+
+/sys/bus/platform/devices/ieee802154fakelb
+
 http://wpan.cakelab.org/
 
 [https://www.utwente.nl/ewi/dacs/colloquium/archive/2010/slides/2010-utwente-6lowpan-rpl-coap.pdf](https://www.utwente.nl/ewi/dacs/colloquium/archive/2010/slides/2010-utwente-6lowpan-rpl-coap.pdf)
