@@ -19,5 +19,23 @@ Problems :
 
 [http://bbs.csdn.net/topics/390534019](http://bbs.csdn.net/topics/390534019)
  
-Using : insmod fakelb numlbs=3 instead adddev
+Using : insmod fakelb.ko numlbs=3 instead adddev
+
+insmod fakelb.ko numlbs=3
+iz add wpan-phy0
+iz add wpan-phy1
+iz add wpan-phy2
+
+ip link set wpan0 address de:ad:be:af:ca:fe:ba:be
+ip link set wpan1 address ca:fe:ca:fe:ca:fe:ca:fe
+ip link set wpan2 address be:be:be:be:be:be:be:be
+
+ifconfig wpan0 up
+ifconfig wpan1 up
+ifconfig wpan2 up
+
+izcoordinator -d tmp -l lease -i wpan0 -p 0x777 -s 1 -c 11
+
+iz assoc wpan1 777 1 11 short
+iz assoc wpan2 777 1 11 short
  
