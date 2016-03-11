@@ -19,4 +19,5 @@ Problems :
 
 [http://bbs.csdn.net/topics/390534019](http://bbs.csdn.net/topics/390534019)
  
+Using fakelb numlbs=3 instead adddev
  
