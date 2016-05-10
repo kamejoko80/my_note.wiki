@@ -25,3 +25,5 @@ XC6209E18AMR : IC RTC cho JF4418
 [PJ-063BH 5V DC JACK](http://www.cui.com/product/resource/pj-063bh.pdf)
 
 [ASUS DC CONNECTOR](https://world.taobao.com/item/39932451023.htm?spm=a312a.7700714.0.0.60axlu#detail)
+
+[DC Power JACK](https://world.taobao.com/item/520123749582.htm?spm=a312a.7700714.0.0.60axlu#detail)
