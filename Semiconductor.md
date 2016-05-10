@@ -21,3 +21,5 @@ K4B4G1646E-BCK0 : DDR3 for S5P4418
 Z3735G Intel ATOM 64bit
 
 XC6209E18AMR : IC RTC cho JF4418
+
+[PJ-063BH 5V DC JACK](http://www.cui.com/product/resource/pj-063bh.pdf)
