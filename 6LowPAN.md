@@ -10,7 +10,7 @@ For Debian S5P4418 :
    
    - $ apt-get intall flex
  
-   - $ apt-get install libnl-genl-3.0    
+   - $ apt-get install libnl-genl-3-dev    
 
    - $ git clone https://github.com/kamejoko80/lowpan-tools.git
  
