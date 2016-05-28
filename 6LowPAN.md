@@ -10,6 +10,8 @@ For Debian S5P4418 :
    
    - $ apt-get intall flex    
 
+   - $ git clone https://github.com/linux-wpan/lowpan-tools.git
+ 
 2> See this turtorial : http://linux-zigbee.sourceforge.net/cgi-bin/trac.cgi/wiki/GettingStarted-0.2
 
 
