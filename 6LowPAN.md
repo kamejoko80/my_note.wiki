@@ -2,6 +2,10 @@ Tham khao them :
 
 http://wpan.cakelab.org/#_wpan_tools
 
+Kernel patch :
+
+https://github.com/beagleboard/kernel/tree/3.8/patches/6lowpan
+
 For Debian S5P4418 :
 
 1> Building user space tool : 
