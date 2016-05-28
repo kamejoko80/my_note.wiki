@@ -8,9 +8,11 @@ For Debian S5P4418 :
    
    - $ apt-get install bison
    
-   - $ apt-get intall flex    
+   - $ apt-get intall flex
+ 
+   - $ apt-get install libnl-genl-3.0    
 
-   - $ git clone https://github.com/linux-wpan/lowpan-tools.git
+   - $ git clone https://github.com/kamejoko80/lowpan-tools.git
  
 2> See this turtorial : http://linux-zigbee.sourceforge.net/cgi-bin/trac.cgi/wiki/GettingStarted-0.2
 
