@@ -2,6 +2,8 @@ Tham khao them :
 
 http://wpan.cakelab.org/#_wpan_tools
 
+https://bergzand.net/6lowpan-on-linux-with-raspberry-pis.html
+
 Kernel patch :
 
 https://github.com/beagleboard/kernel/tree/3.8/patches/6lowpan
