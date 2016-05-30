@@ -8,6 +8,8 @@ https://wiki.analog.com/resources/tools-software/linux-drivers/networking-mac802
 
 https://code.google.com/archive/p/linux-wsn/
 
+http://www.iij-ii.co.jp/lab/seminars/slides/iijlab-seminar-20130807.pdf
+
 Kernel patch :
 
 https://github.com/beagleboard/kernel/tree/3.8/patches/6lowpan
