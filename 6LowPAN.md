@@ -12,6 +12,8 @@ http://www.iij-ii.co.jp/lab/seminars/slides/iijlab-seminar-20130807.pdf
 
 http://www.embedded.com/electronics-blogs/embedded-cloud-talkers/4236873/How-to-setup-a-6LoWPAN-network
 
+http://www.atmel.com/Images/doc8240.pdf
+
 Kernel patch :
 
 https://github.com/beagleboard/kernel/tree/3.8/patches/6lowpan
