@@ -14,6 +14,8 @@ http://www.embedded.com/electronics-blogs/embedded-cloud-talkers/4236873/How-to-
 
 http://www.atmel.com/Images/doc8240.pdf
 
+http://www.electronicsfaq.com/2012/12/simple-tcp-client-server-sockets.html
+
 Kernel patch :
 
 https://github.com/beagleboard/kernel/tree/3.8/patches/6lowpan
