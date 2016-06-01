@@ -18,6 +18,8 @@ Kernel patch :
 
 https://github.com/beagleboard/kernel/tree/3.8/patches/6lowpan
 
+https://github.com/RIOT-OS/RIOT/issues/3588
+
 For Debian S5P4418 :
 
 1> Building user space tool : 
