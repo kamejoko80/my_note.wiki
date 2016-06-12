@@ -16,6 +16,8 @@ http://www.atmel.com/Images/doc8240.pdf
 
 http://www.electronicsfaq.com/2012/12/simple-tcp-client-server-sockets.html
 
+http://processors.wiki.ti.com/index.php/Contiki-6LOWPAN-BBB
+
 Kernel patch :
 
 https://github.com/beagleboard/kernel/tree/3.8/patches/6lowpan
