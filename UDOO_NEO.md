@@ -1,0 +1,1 @@
+http://allthingsembedded.blogspot.com/2016/01/udoo-neo-and-openocd-working.html
