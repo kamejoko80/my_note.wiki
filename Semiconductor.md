@@ -7,6 +7,9 @@ https://world.taobao.com/item/520189330152.htm?spm=a312a.7700714.0.0.zusE5z#deta
 
 or RL-SM02BS-8723BS
 
+Du dinh mua cai nay : 
+
+https://world.taobao.com/item/533287368278.htm?spm=a312a.7700714.0.0.Dij57v#detail
 
 -------------------------------------------------------------------
 
