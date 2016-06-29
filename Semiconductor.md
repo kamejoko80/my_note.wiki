@@ -1,3 +1,13 @@
+-------------------------------------------------------------------
+Linh kien can mua : 
+
+RTL8723BS
+
+https://world.taobao.com/item/520189330152.htm?spm=a312a.7700714.0.0.zusE5z#detail
+
+
+-------------------------------------------------------------------
+
 [CODACA INDUCTOR](http://www.codaca.com.hk/about.htm)
 
 [Tao Bao Equiqalent Page](http://www.1688.com/)
