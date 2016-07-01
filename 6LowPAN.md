@@ -30,6 +30,8 @@ For Debian S5P4418 :
 
    - http://linux-zigbee.sourceforge.net/cgi-bin/trac.cgi/wiki/BuildingUserspaceTools
 
+   - $ apt-get install automake libtool pkg-config 
+
    - $ apt-get install libnl-3-dev
    
    - $ apt-get install bison
