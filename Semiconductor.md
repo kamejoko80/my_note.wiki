@@ -1,6 +1,11 @@
 -------------------------------------------------------------------
 Linh kien can mua : 
 
+4.3" TFT LCD which Capacitive touch, gia good
+ 
+https://world.taobao.com/item/525589295404.htm?fromSite=main&spm=a312a.7700824.w4004-12527769776.2.tk2b8b
+
+
 RTL8723BS
 
 https://world.taobao.com/item/520189330152.htm?spm=a312a.7700714.0.0.zusE5z#detail
