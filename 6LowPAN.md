@@ -3,6 +3,7 @@ RIOT
 
 https://github.com/airfy/RIOT/tree/airfy-home-ethos-dev/boards/airfy-home
 
+https://www.mail-archive.com/users@riot-os.org/msg00302.html
 
 
 --------------------------------------------------
