@@ -8,7 +8,10 @@ https://www.mail-archive.com/users@riot-os.org/msg00302.html
 https://www.mail-archive.com/users@riot-os.org/thrd2.html
 
 // Contiki with F4
+
 http://vedder.se/2013/10/a-contiki-port-for-my-custom-cc2520stm32f4-boards/
+
+http://www.libelium.com/products/waspmote-mote-runner-6lowpan/
 
 --------------------------------------------------
 
