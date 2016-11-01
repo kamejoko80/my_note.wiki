@@ -1,3 +1,6 @@
+u-boot : fastboot reference
+
+https://github.com/LeMaker/u-boot/blob/master/doc/README.android-fastboot
 
 [https://en.wikipedia.org/wiki/Comparison_of_real-time_operating_systems](https://en.wikipedia.org/wiki/Comparison_of_real-time_operating_systems)
 
