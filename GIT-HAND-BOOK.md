@@ -12,4 +12,8 @@ $ git checkout master
 
 $ git pull https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git BRANCH_NAME
 
-$ git push origin master 
+$ git push origin master
+
+Checkout outside git repo:
+
+git --git-dir=repo/.git checkout 3f9809b0
